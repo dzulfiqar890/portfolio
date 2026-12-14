@@ -32,7 +32,7 @@ export default function HomePage() {
         {/* 1. Home / Hero */}
         <HeroSection />
 
-        <StripeDivider lightColor="var(--sky)" darkColor="var(--surface-dark)" />
+        {/*<StripeDivider lightColor="var(--sky)" darkColor="var(--surface-dark)" />*/}
 
         {/* 2. Tech Stack */}
         <TechStackSection />

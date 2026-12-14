@@ -197,6 +197,27 @@ export function HeroSection() {
                 ) : (
                   <div className="w-full p-2">
                     <HeroVoxelScene />
+                    <div className="absolute top-4 right-4 z-10 group/icon">
+                      <Image
+                        src="/images/mingkem.png"
+                        alt=""
+                        width={80}
+                        height={80}
+                        className="w-16 h-16 sm:w-20 sm:h-20 object-cover
+                                  transition-opacity duration-300
+                                  group-hover/icon:opacity-0"
+                      />
+
+                      <Image
+                        src="/images/mangap.png"
+                        alt=""
+                        width={80}
+                        height={80}
+                        className="absolute inset-0 w-16 h-16 sm:w-20 sm:h-20
+                                  object-cover opacity-0 transition-opacity duration-300
+                                  group-hover/icon:opacity-100"
+                      />
+                  </div>
                   </div>
                 )}
               </div>
