@@ -58,7 +58,7 @@ export function TechStackSection() {
   return (
     <section
       id="tech-stack"
-      className="bg-[var(--surface-dark)] text-[var(--ink-on-dark)] px-6 sm:px-12 lg:px-16 py-20 sm:py-28"
+      className="cv-auto bg-[var(--surface-dark)] text-[var(--ink-on-dark)] px-6 sm:px-12 lg:px-16 py-20 sm:py-28"
     >
       <div className="max-w-[1200px] mx-auto">
         <div className="flex flex-wrap items-end justify-between gap-6 mb-10">

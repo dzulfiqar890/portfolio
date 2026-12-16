@@ -64,7 +64,7 @@ function StatCounter({
         {display}
         {suffix}
       </span>
-      <span className="font-body text-[13px] text-[var(--muted-on-light)]">{label}</span>
+      <span className="font-body text-[14px] text-[var(--muted-on-light)]">{label}</span>
     </div>
   );
 }
@@ -78,7 +78,6 @@ export function HeroSection() {
     once: true,
   });
   const [heroViewMode, setHeroViewMode] = useState<'photo' | 'desk'>('photo');
-  const [marqueePaused, setMarqueePaused] = useState(false);
 
   const pauseAnim = !heroInView || reducedMotion;
 
@@ -243,16 +242,8 @@ export function HeroSection() {
         </div>
 
         {/* Thin Role Marquee */}
-        <div
-          onMouseEnter={() => setMarqueePaused(true)}
-          onMouseLeave={() => setMarqueePaused(false)}
-          className="mt-10 border-y-4 border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)] py-3 px-4 overflow-hidden"
-        >
-          <div
-            className={`flex flex-wrap items-center justify-center gap-6 font-pixel text-[12px] ${
-              marqueePaused || pauseAnim ? '' : ''
-            }`}
-          >
+        <div className="mt-10 border-y-4 border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)] py-3 px-4 overflow-hidden">
+          <div className="flex flex-wrap items-center justify-center gap-6 font-pixel text-[12px]">
             {PROFILE_DATA.marqueeRoles.map((role, idx) => (
               <span key={idx} className="inline-flex items-center gap-3">
                 <PixelSticker kind="star" className="w-4 h-4" />

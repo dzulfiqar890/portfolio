@@ -14,8 +14,9 @@ import { ProjectsSection } from '@/components/sections/ProjectsSection';
 import { ContactSection } from '@/components/sections/ContactSection';
 import { CanvasRegistryProvider } from '@/components/three/CanvasManager';
 import { DebugOverlay } from '@/components/three/DebugOverlay';
+import { AudioManager } from '@/components/audio/AudioManager';
+import { MusicDock } from '@/components/audio/MusicDock';
 import { PixelDivider } from '@/components/ui/PixelDivider';
-import { StripeDivider } from '@/components/ui/StripeDivider';
 
 export default function HomePage() {
   const { isSwitchingLang } = useApp();
@@ -59,6 +60,8 @@ export default function HomePage() {
       </main>
 
       <Footer />
+      <AudioManager />
+      <MusicDock />
       </div>
     </CanvasRegistryProvider>
   );
